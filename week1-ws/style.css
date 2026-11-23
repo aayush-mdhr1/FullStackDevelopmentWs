@@ -1,0 +1,27 @@
+	#main-title {
+		color:#780000;
+	}
+
+	body{
+		padding:2rem;
+	}
+
+	nav{
+		display:flex;
+		flex-direction: row;
+		justify-content: space-between;
+		align-items: center;
+
+	}
+
+	#main-nav-links{
+		display: flex;
+		flex-direction: row; 
+		gap:2rem;
+		list-style: none;
+	}
+
+	#main-nav-links a{
+		text-decoration: none;
+	}
+
